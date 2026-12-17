@@ -1,30 +1,30 @@
-﻿status: running
-finished runs: 34 of 36
-updated: 2026-12-17 17:46
+﻿status: finished
+finished runs: 36 of 36
+updated: 2026-12-17 17:51
 
 --- last log lines ---
-  ep  80 | train loss 0.001 acc 1.000 | test acc 0.094
-  ep  90 | train loss 0.001 acc 1.000 | test acc 0.094
-  ep 100 | train loss 0.001 acc 1.000 | test acc 0.094
-  done in 105s -> results\p1.0_l2_s2.json
-=== p=0.0 reg=both seed=2 ===
-  ep   1 | train loss 2.046 acc 0.290 | test acc 0.297
-  ep  10 | train loss 1.070 acc 0.618 | test acc 0.565
-  ep  20 | train loss 0.552 acc 0.827 | test acc 0.656
-  ep  30 | train loss 0.180 acc 0.963 | test acc 0.692
-  ep  40 | train loss 0.059 acc 0.995 | test acc 0.692
-  ep  50 | train loss 0.018 acc 1.000 | test acc 0.699
-  ep  60 | train loss 0.008 acc 1.000 | test acc 0.706
-  ep  70 | train loss 0.007 acc 1.000 | test acc 0.704
-  ep  80 | train loss 0.003 acc 1.000 | test acc 0.708
-  ep  90 | train loss 0.002 acc 1.000 | test acc 0.713
-  ep 100 | train loss 0.002 acc 1.000 | test acc 0.711
-  done in 104s -> results\p0.0_both_s2.json
-=== p=0.5 reg=both seed=2 ===
-  ep   1 | train loss 2.282 acc 0.130 | test acc 0.167
-  ep  10 | train loss 2.098 acc 0.296 | test acc 0.457
-  ep  20 | train loss 1.923 acc 0.356 | test acc 0.485
-  ep  30 | train loss 1.577 acc 0.511 | test acc 0.507
-  ep  40 | train loss 0.888 acc 0.801 | test acc 0.464
-  ep  50 | train loss 0.315 acc 0.966 | test acc 0.429
-  ep  60 | train loss 0.104 acc 0.995 | test acc 0.433
+  ep  40 | train loss 2.074 acc 0.293 | test acc 0.100
+  ep  50 | train loss 1.584 acc 0.576 | test acc 0.100
+  ep  60 | train loss 0.850 acc 0.875 | test acc 0.090
+  ep  70 | train loss 0.285 acc 0.984 | test acc 0.090
+  ep  80 | train loss 0.111 acc 0.997 | test acc 0.091
+  ep  90 | train loss 0.049 acc 0.999 | test acc 0.103
+  ep 100 | train loss 0.024 acc 1.000 | test acc 0.095
+  done in 105s -> results\p1.0_both_s2.json
+| label noise | regularization | final train acc | final test acc | acc on corrupted samples | epochs to 99% train acc |
+|---|---|---|---|---|---|
+| true labels | none | 1.000 ± 0.000 | 0.646 ± 0.003 | n/a | 21 (3/3 runs) |
+| true labels | dropout | 1.000 ± 0.000 | 0.704 ± 0.003 | n/a | 36 (3/3 runs) |
+| true labels | l2 | 1.000 ± 0.000 | 0.644 ± 0.001 | n/a | 21 (3/3 runs) |
+| true labels | both | 1.000 ± 0.000 | 0.707 ± 0.003 | n/a | 37 (3/3 runs) |
+| 50% corrupted | none | 1.000 ± 0.000 | 0.361 ± 0.003 | 1.000 | 32 (3/3 runs) |
+| 50% corrupted | dropout | 1.000 ± 0.000 | 0.431 ± 0.004 | 1.000 | 54 (3/3 runs) |
+| 50% corrupted | l2 | 1.000 ± 0.000 | 0.361 ± 0.004 | 1.000 | 32 (3/3 runs) |
+| 50% corrupted | both | 1.000 ± 0.000 | 0.430 ± 0.006 | 1.000 | 56 (3/3 runs) |
+| random labels | none | 1.000 ± 0.000 | 0.094 ± 0.000 | 1.000 | 39 (3/3 runs) |
+| random labels | dropout | 1.000 ± 0.000 | 0.095 ± 0.004 | 1.000 | 68 (3/3 runs) |
+| random labels | l2 | 1.000 ± 0.000 | 0.096 ± 0.002 | 1.000 | 41 (3/3 runs) |
+| random labels | both | 1.000 ± 0.000 | 0.096 ± 0.002 | 1.000 | 73 (3/3 runs) |
+figures saved in figures
+DONE. Copy send_back.zip back to the first computer.
+Press any key to continue . . . 
