@@ -31,3 +31,6 @@ On Windows with an NVIDIA GPU, double-click `run_gpu.bat` to do all of this.
 - A training subset instead of all 50,000 images
 - Full 32x32 images with per-channel normalization, not 28x28 crops with per-image whitening
 - Constant learning rate, no decay
+
+See `START_HERE.txt` for step-by-step instructions. `results_quick/` and `figures_quick/` hold
+the short code check only (2,000 images, 15 epochs); do not use them as results.

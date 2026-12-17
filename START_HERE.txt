@@ -1,0 +1,7 @@
+HOW TO RUN ON THE OTHER PC (Windows with an NVIDIA graphics card)
+
+1. Install Python 3.12 from python.org. Tick "Add python.exe to PATH".
+2. On GitHub: Code, then Download ZIP, then "Extract All".
+3. Double-click run_gpu.bat. The first run downloads PyTorch (a few GB).
+4. Leave it until it says DONE. If it stops, run it again: finished runs are kept.
+5. Copy send_back.zip back to the first computer.

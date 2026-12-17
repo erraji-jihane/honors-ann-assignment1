@@ -1,6 +1,4 @@
 data/
-results_quick/
-figures_quick/
 __pycache__/
 .venv/
 .dist/
