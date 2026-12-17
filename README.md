@@ -11,6 +11,8 @@ python replication.py          # full experiment, GPU recommended
 python plot.py                 # figures/ and figures/summary.md
 ```
 
+On Windows with an NVIDIA GPU, double-click `run_gpu.bat` to do all of this.
+
 `python replication.py --quick` is a short check that the code runs. It writes to
 `results_quick/` and is too short to show memorization.
 
