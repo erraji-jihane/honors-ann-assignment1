@@ -1,30 +1,30 @@
 ﻿status: running
-finished runs: 31 of 36
-updated: 2026-12-17 17:41
+finished runs: 34 of 36
+updated: 2026-12-17 17:46
 
 --- last log lines ---
-  ep  90 | train loss 0.029 acc 0.999 | test acc 0.088
-  ep 100 | train loss 0.015 acc 1.000 | test acc 0.098
-  done in 104s -> results\p1.0_dropout_s2.json
-=== p=0.0 reg=l2 seed=2 ===
-  ep   1 | train loss 1.997 acc 0.281 | test acc 0.282
-  ep  10 | train loss 0.849 acc 0.706 | test acc 0.599
-  ep  20 | train loss 0.081 acc 0.981 | test acc 0.629
-  ep  30 | train loss 0.002 acc 1.000 | test acc 0.649
-  ep  40 | train loss 0.002 acc 1.000 | test acc 0.651
-  ep  50 | train loss 0.002 acc 1.000 | test acc 0.650
-  ep  60 | train loss 0.002 acc 1.000 | test acc 0.648
-  ep  70 | train loss 0.002 acc 1.000 | test acc 0.650
-  ep  80 | train loss 0.002 acc 1.000 | test acc 0.648
-  ep  90 | train loss 0.002 acc 1.000 | test acc 0.647
-  ep 100 | train loss 0.002 acc 1.000 | test acc 0.646
-  done in 105s -> results\p0.0_l2_s2.json
-=== p=0.5 reg=l2 seed=2 ===
-  ep   1 | train loss 2.271 acc 0.145 | test acc 0.196
-  ep  10 | train loss 2.030 acc 0.319 | test acc 0.460
-  ep  20 | train loss 1.344 acc 0.569 | test acc 0.421
-  ep  30 | train loss 0.082 acc 0.980 | test acc 0.350
-  ep  40 | train loss 0.001 acc 1.000 | test acc 0.365
-  ep  50 | train loss 0.001 acc 1.000 | test acc 0.370
-  ep  60 | train loss 0.001 acc 1.000 | test acc 0.367
-  ep  70 | train loss 0.001 acc 1.000 | test acc 0.369
+  ep  80 | train loss 0.001 acc 1.000 | test acc 0.094
+  ep  90 | train loss 0.001 acc 1.000 | test acc 0.094
+  ep 100 | train loss 0.001 acc 1.000 | test acc 0.094
+  done in 105s -> results\p1.0_l2_s2.json
+=== p=0.0 reg=both seed=2 ===
+  ep   1 | train loss 2.046 acc 0.290 | test acc 0.297
+  ep  10 | train loss 1.070 acc 0.618 | test acc 0.565
+  ep  20 | train loss 0.552 acc 0.827 | test acc 0.656
+  ep  30 | train loss 0.180 acc 0.963 | test acc 0.692
+  ep  40 | train loss 0.059 acc 0.995 | test acc 0.692
+  ep  50 | train loss 0.018 acc 1.000 | test acc 0.699
+  ep  60 | train loss 0.008 acc 1.000 | test acc 0.706
+  ep  70 | train loss 0.007 acc 1.000 | test acc 0.704
+  ep  80 | train loss 0.003 acc 1.000 | test acc 0.708
+  ep  90 | train loss 0.002 acc 1.000 | test acc 0.713
+  ep 100 | train loss 0.002 acc 1.000 | test acc 0.711
+  done in 104s -> results\p0.0_both_s2.json
+=== p=0.5 reg=both seed=2 ===
+  ep   1 | train loss 2.282 acc 0.130 | test acc 0.167
+  ep  10 | train loss 2.098 acc 0.296 | test acc 0.457
+  ep  20 | train loss 1.923 acc 0.356 | test acc 0.485
+  ep  30 | train loss 1.577 acc 0.511 | test acc 0.507
+  ep  40 | train loss 0.888 acc 0.801 | test acc 0.464
+  ep  50 | train loss 0.315 acc 0.966 | test acc 0.429
+  ep  60 | train loss 0.104 acc 0.995 | test acc 0.433
