@@ -1,8 +1,30 @@
 ﻿status: running
-finished runs: 0 of 36
-updated: 2026-12-17 16:45
+finished runs: 2 of 36
+updated: 2026-12-17 16:50
 
 --- last log lines ---
-Python 3.15.2
-16.0 NVIDIA GeForce GTX 1660 Ti
-device: cuda
+  ep  70 | train loss 0.000 acc 1.000 | test acc 0.647
+  ep  80 | train loss 0.000 acc 1.000 | test acc 0.648
+  ep  90 | train loss 0.000 acc 1.000 | test acc 0.647
+  ep 100 | train loss 0.000 acc 1.000 | test acc 0.647
+  done in 106s -> results\p0.0_none_s0.json
+=== p=0.5 reg=none seed=0 ===
+  ep   1 | train loss 2.277 acc 0.167 | test acc 0.227
+  ep  10 | train loss 1.968 acc 0.340 | test acc 0.474
+  ep  20 | train loss 1.050 acc 0.662 | test acc 0.389
+  ep  30 | train loss 0.077 acc 0.981 | test acc 0.334
+  ep  40 | train loss 0.010 acc 0.999 | test acc 0.354
+  ep  50 | train loss 0.000 acc 1.000 | test acc 0.359
+  ep  60 | train loss 0.000 acc 1.000 | test acc 0.361
+  ep  70 | train loss 0.000 acc 1.000 | test acc 0.361
+  ep  80 | train loss 0.000 acc 1.000 | test acc 0.361
+  ep  90 | train loss 0.000 acc 1.000 | test acc 0.361
+  ep 100 | train loss 0.000 acc 1.000 | test acc 0.361
+  done in 107s -> results\p0.5_none_s0.json
+=== p=1.0 reg=none seed=0 ===
+  ep   1 | train loss 2.302 acc 0.112 | test acc 0.129
+  ep  10 | train loss 2.284 acc 0.137 | test acc 0.092
+  ep  20 | train loss 2.141 acc 0.253 | test acc 0.095
+  ep  30 | train loss 0.798 acc 0.754 | test acc 0.090
+  ep  40 | train loss 0.055 acc 0.988 | test acc 0.106
+  ep  50 | train loss 0.001 acc 1.000 | test acc 0.097
