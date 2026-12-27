@@ -19,9 +19,8 @@ rem older cards need the older cuda build
 %CHECK% || goto fail
 %PY% -u replication.py || goto fail
 %PY% plot.py || goto fail
-powershell -NoProfile -Command "Compress-Archive -Force -Path results,figures -DestinationPath send_back.zip"
 echo.
-echo DONE. Copy send_back.zip back to the first computer.
+echo DONE. Results are in results\ and the figures in figures\.
 goto end
 
 :fail

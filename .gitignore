@@ -2,3 +2,8 @@ data/
 __pycache__/
 .venv/
 .dist/
+results_quick/
+figures_quick/
+results_cpu_check/
+progress.txt
+send_back.zip
